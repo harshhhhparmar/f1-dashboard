@@ -9,11 +9,10 @@ export function SectionHeading({ eyebrow, title, description, action }) {
     <div className="mb-5 flex flex-wrap items-end justify-between gap-4">
       <div>
         <div className="flex items-center gap-2">
-          <span className="h-3 w-1 rounded-full bg-f1red" />
-          <p className="label text-f1red/90">{eyebrow}</p>
+          <span className="sticker">{eyebrow}</span>
         </div>
-        <h2 className="mt-2 text-2xl font-bold uppercase tracking-tight sm:text-3xl">{title}</h2>
-        {description ? <p className="mt-1 max-w-2xl text-sm text-muted">{description}</p> : null}
+        <h2 className="hand-heading mt-3 text-3xl text-white sm:text-4xl">{title}</h2>
+        {description ? <p className="mt-2 max-w-2xl text-base text-muted">{description}</p> : null}
       </div>
       {action ? <div className="flex items-center gap-2">{action}</div> : null}
     </div>

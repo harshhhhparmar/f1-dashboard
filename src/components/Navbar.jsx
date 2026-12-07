@@ -14,16 +14,16 @@ export default function Navbar({ season, onSeasonChange }) {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-40 border-b border-white/[0.06] bg-ink/80 backdrop-blur-xl">
+    <header className="sticky top-0 z-40 border-b-4 border-dashed border-hi/60 bg-ink/90 backdrop-blur-xl">
       <div className="mx-auto flex max-w-[1400px] items-center gap-4 px-4 py-3 sm:px-6 lg:px-8">
         <a href="#top" className="group flex items-center gap-3" onClick={() => setOpen(false)}>
-          <span className="grid h-9 w-9 place-items-center rounded-lg bg-f1red text-sm font-black italic tracking-tighter text-white shadow-[0_0_28px_-6px_rgba(225,6,0,0.9)]">
+          <span className="grid h-10 w-10 place-items-center border-2 border-black bg-hi text-base font-black italic text-black shadow-[4px_4px_0_0_#000]" style={{ transform: 'rotate(-6deg)' }}>
             F1
           </span>
           <span className="leading-none">
-            <span className="block text-sm font-bold tracking-[0.22em] text-white">PIT WALL</span>
-            <span className="mt-1 block text-[9px] uppercase tracking-[0.3em] text-muted">
-              Telemetry &amp; schedule
+            <span className="hand-heading block text-xl text-white">PIT WALL</span>
+            <span className="mt-1 block text-[10px] font-bold uppercase tracking-[0.2em] text-muted">
+              telemetry &amp; schedule ★
             </span>
           </span>
         </a>

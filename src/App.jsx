@@ -94,11 +94,11 @@ export default function App() {
           sessionsError={sessionsApi.error}
         />
 
-        <footer className="mt-16 border-t border-white/[0.06] pt-6 text-[11px] leading-relaxed text-muted">
+        <footer className="mt-16 border-t-4 border-dashed border-hi/40 pt-6 text-sm leading-relaxed text-muted">
           <div className="flex flex-wrap items-center justify-between gap-3">
-            <p>
-              <span className="font-bold uppercase tracking-[0.2em] text-white/70">Pit Wall</span> ·
-              Built with React, Tailwind CSS, Recharts and Lucide.
+            <p className="hand-heading text-lg text-white">
+              ★ PIT WALL ★
+              <span className="ml-2 text-sm font-normal text-muted">scribbled with React, Tailwind, Recharts &amp; Lucide</span>
             </p>
             <div className="flex items-center gap-4">
               <a
