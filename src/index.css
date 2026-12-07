@@ -1,0 +1,71 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-ink: #07080a;
+  --color-panel: #0d0f13;
+  --color-panel-2: #12161c;
+  --color-line: #1e242c;
+  --color-muted: #8a94a3;
+  --color-f1red: #e10600;
+  --font-sans: 'Titillium Web', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+
+  body {
+    @apply bg-ink text-white antialiased;
+    background-image:
+      radial-gradient(60rem 40rem at 85% -10%, rgba(225, 6, 0, 0.14), transparent 70%),
+      radial-gradient(50rem 30rem at 5% 0%, rgba(54, 113, 198, 0.12), transparent 70%);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+  }
+
+  ::selection {
+    background: rgba(225, 6, 0, 0.35);
+  }
+
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0b0d10;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #242a33;
+    border-radius: 999px;
+    border: 2px solid #0b0d10;
+  }
+}
+
+@layer components {
+  .tnum {
+    font-variant-numeric: tabular-nums;
+  }
+
+  .card {
+    @apply rounded-2xl border border-line bg-panel;
+  }
+
+  .chip {
+    @apply inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/[0.04] px-2.5 py-1 text-[10px] font-semibold uppercase tracking-[0.16em] text-white/70;
+  }
+
+  .label {
+    @apply text-[10px] font-semibold uppercase tracking-[0.24em] text-muted;
+  }
+
+  .select {
+    @apply w-full cursor-pointer appearance-none rounded-xl border border-line bg-panel-2 px-3 py-2.5 pr-9 text-sm font-semibold text-white outline-none transition hover:border-white/20 focus:border-f1red/70 focus:ring-2 focus:ring-f1red/20;
+  }
+}
+
+.recharts-surface:focus {
+  outline: none;
+}
