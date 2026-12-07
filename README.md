@@ -1,33 +1,32 @@
-# F1 Telemetry Dashboard
+# F1 Pit Wall — Telemetry & Race Schedule
 
-A dark, pit-wall styled Formula 1 dashboard built with React, Vite and Tailwind CSS.
-It covers the full season: race calendar, driver and constructor standings, driver
-head-to-head comparison, telemetry traces, and a Cricbuzz-style **Race Centre** with
-live timing for every round.
+> **Live demo:** https://harshhhhparmar.github.io/f1-dashboard/
+> **Code:** https://github.com/harshhhhparmar/f1-dashboard
+
+A dark, pit-wall styled Formula 1 dashboard for the 2026 season. Race calendar,
+championship standings, driver head-to-head, car telemetry, and a Cricbuzz-style
+**Race Centre** covering every round — including races after the title is decided.
+
+![Pit Wall dashboard](https://harshhhhparmar.github.io/f1-dashboard/)
 
 ## Features
 
-- **Season selector** — 1950 to the current season.
-- **Race calendar** — every round with circuit, date and winner.
-- **Standings** — drivers and constructors, with points progress.
-- **Driver head-to-head** — pick two drivers and compare season results side by side.
-- **Telemetry** — speed/throttle/brake traces for a chosen session.
-- **Race Centre** — for any round: full weekend session list, classification
-  (race, sprint, qualifying), fastest laps and gaps, pit stops, race control
-  messages, weather, and a live timing board during an ongoing session.
+- **Season selector** — 2024 / 2025 / 2026.
+- **Race calendar** — every round with circuit, date, winner and a link into its Race Centre.
+- **Standings** — drivers and constructors with points.
+- **Head-to-head** — compare two drivers' season results side by side.
+- **Telemetry** — speed / throttle / brake traces per session.
+- **Race Centre** — full weekend session list, classification (race, sprint, qualifying),
+  fastest laps and gaps, pit stops, race control messages, weather, and a live timing
+  board while a session is running.
 
-## Data sources
-
-Both APIs are free and need no key:
+## Data sources (both free, no API key)
 
 - [Jolpica-F1](https://github.com/jolpica/jolpica-f1) — schedule, results, standings.
-- [OpenF1](https://openf1.org) — sessions, positions, intervals, laps, pit stops,
-  race control, weather.
+- [OpenF1](https://openf1.org) — sessions, positions, intervals, laps, pit stops, race control, weather.
 
-Responses are cached in `sessionStorage` to keep the request count low.
-
-> Note: the live timing board only shows data while a session is actually running.
-> Outside a race weekend it stays idle by design.
+Responses are cached in `sessionStorage` to keep request counts low. OpenF1 covers
+sessions from 2023 onward.
 
 ## Run locally
 
@@ -50,3 +49,7 @@ npm run preview
 Pushing to `main` triggers `.github/workflows/deploy.yml`, which builds the app and
 publishes `dist/` to GitHub Pages. In the repository settings, set
 **Settings → Pages → Source** to **GitHub Actions** once.
+
+## Stack
+
+React 19 · Vite 6 · Tailwind CSS 4 · Recharts · Lucide React
